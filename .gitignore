@@ -1,0 +1,18 @@
+# Secrets (pour exo1)
+.env
+
+# Backups / archives (pour exo 2)
+*.tgz
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
