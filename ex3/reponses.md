@@ -21,8 +21,12 @@ Q7. Dans une application réelle, isoler les réseaux améliore la sécurité en
 Schéma des réseaux (Partie E) :
 
 1) État initial et après déconnexion (ping échoue) :
+![Shema Partie E 1](image_shema_main1.webp)
 
-![Shema Partie E 1](ex3/image_shema_main1.jpg)
 
 2) Pendant la connexion temporaire avec docker network connect (ping réussit) :
- ![Shema Partie E 2](ex3/image_shema_main2.webp)
+
+![Shema Partie E 2](image_shema_main2.jpg)
+
+
+
